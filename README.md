@@ -172,7 +172,7 @@ No boilerplate. No config files. No data leaves your machine except to the Groq 
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/codev-aryan/openspec.git
+git clone https://github.com/mehta-aryan/openspec.git
 cd openspec
 ```
 
@@ -280,7 +280,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Run OpenSpec
-        uses: codev-aryan/openspec@main
+        uses: mehta-aryan/openspec@main
         with:
           target: index.html
           groq_api_key: ${{ secrets.GROQ_API_KEY }}
@@ -313,7 +313,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Audit accessibility
-        uses: codev-aryan/openspec@main
+        uses: mehta-aryan/openspec@main
         with:
           target: ./src/index.html
           groq_api_key: ${{ secrets.GROQ_API_KEY }}
@@ -407,7 +407,7 @@ Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for details.
 
 <div align="center">
 
-Built for **FOSS 2026** by [@codev-aryan](https://github.com/codev-aryan)
+Built for **FOSS 2026** by [@mehta-aryan](https://github.com/mehta-aryan)
 
 *Making the web accessible shouldn't require a manual.*
 
