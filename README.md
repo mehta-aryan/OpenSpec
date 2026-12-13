@@ -1,6 +1,6 @@
 # ⚡ OpenSpec
 
-A Node.js CLI that audits HTML for accessibility violations with **axe-core**, then asks **Llama 3.1** for a corrected version of each failing element.
+A Node.js CLI that audits HTML for accessibility violations with **axe-core**, then asks **GPT-OSS 20B** for a corrected version of each failing element.
 
 ![Node.js](https://img.shields.io/badge/Node.js-20.19%2B-339933?logo=nodedotjs&logoColor=white)
 ![axe-core](https://img.shields.io/badge/engine-axe--core-663399)
@@ -11,7 +11,7 @@ A Node.js CLI that audits HTML for accessibility violations with **axe-core**, t
 ## Features
 
 - Audits a local HTML file or a URL using axe-core inside jsdom, with no real browser.
-- Generates fixes with `llama-3.1-8b-instant` through the Groq API, with requests sent concurrently.
+- Generates fixes with `openai/gpt-oss-20b` through the Groq API, with requests sent concurrently.
 - Shows color-coded before/after diffs with each violation's severity.
 - Writes a patched copy with `--fix`, leaving the original file unchanged.
 - Fails CI with `--strict`, and ships as a composite GitHub Action.

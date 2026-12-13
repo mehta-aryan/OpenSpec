@@ -121,8 +121,8 @@ function printDiff({ index, violationId, description, impact, brokenHtml, fixedH
 function printBanner() {
   console.log("\n");
   console.log(style("  ⚡ OpenSpec — Self-Healing Accessibility", ANSI.bold, ANSI.cyan));
-  console.log(style("  Powered by axe-core + Llama 3 via Groq", ANSI.dim));
-  console.log("\n");
+ console.log(style("  Powered by axe-core + Groq", ANSI.dim));
+ console.log("\n");
 }
 
 /**

@@ -11,7 +11,7 @@ inputs:
     required: true
     default: 'index.html'
   groq_api_key:
-    description: 'Your Groq API Key for Llama 3 fixes'
+    description: 'Your Groq API Key for AI fixes'
     required: true
   max:
     description: 'Maximum number of violations to process'
