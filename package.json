@@ -8,16 +8,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/codev-aryan/OpenSpec.git"
+    "url": "git+https://github.com/mehta-aryan/OpenSpec.git"
   },
   "keywords": [],
-  "author": "codev-aryan",
+  "author": "mehta-aryan",
   "license": "MIT",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/codev-aryan/OpenSpec/issues"
+    "url": "https://github.com/mehta-aryan/OpenSpec/issues"
   },
-  "homepage": "https://github.com/codev-aryan/OpenSpec#readme",
+  "homepage": "https://github.com/mehta-aryan/OpenSpec#readme",
   "dependencies": {
     "axe-core": "^4.11.1",
     "dotenv": "^17.3.1",
